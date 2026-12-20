@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Style+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/stylebooking.css">
+</head>
+<body>
+    <header class="head">
+        <div class="logo">
+            <a href="../index.html" class="logo-link">
+                <img src="/assets/travellogo1.png" alt="logo of the travel website" class="logo">
+            </a>
+        </div>
+        <nav class="navi">
+            <input type="checkbox" name="nav" id="nav-toggle">
+            <label for="nav-toggle" class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+            <div class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="./destination.html">Destination</a>
+                <a href="./booking.html">Booking</a>
+                <a href="./about.html">About</a>
+            </div>
+            <div class="button14">
+                <button>Sign-in</button>
+            </div>
+        </nav>
+    </header>
+    <section class="hero">
+        <h1>Book Your Dream Escape</h1>
+    </section>
+    <section class="intro">
+        <h2>Begin Your Journey</h2>
+        <p>Whether you are dreaming of coastal views, quiet highlands, or a lively city break, share your plans here and let us build your ideal trip.</p>
+    </section>
+    <section class="booking" id="booking">
+        <h2>Book your destination here</h2>
+        <div class="form">
+            <form action="" class="bookingform">
+                <div class="form-group">
+                    <label for="destination-name">Destination Name: </label>
+                    <input type="text" id="destination-name" name="destination" placeholder="e.g., Paris, France">
+                </div>
+                <div class="form-group">
+                    <label for="traveler-name">Name: </label>
+                    <input type="text" id="traveler-name" name="name" placeholder="e.g., John Josh" required>
+                </div>
+                <div class="form-group">
+                    <label for="traveler-email">Email: </label>
+                    <input type="email" id="traveler-email" name="email" placeholder="e.g., example@gmail.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="traveler-age">Age: </label>
+                    <input type="number" id="traveler-age" name="age" min="1" placeholder="e.g., 25">
+                </div>
+                <div class="form-group">
+                    <label for="travel-date">Travel Date: </label>
+                    <input type="date" id="travel-date" name="date">
+                </div>
+                <div class="buttonflex">
+                    <button class="button" type="submit">Submit</button>
+                    <button class="buttonreset" type="reset">Reset Form</button>
+                </div>
+            </form>
+        </div>
+    </section>
+    <section class="destinationselection">
+        <h2>Our Suggested Trips</h2>
+        <div class="destination1">
+            <article class="destinationcards">
+                <img src="/assets/sydney.jpg" alt="sydney, australia" class="img3">
+                <p class="name">Sydney, Australia</p>
+                <p class="description">6 - 7 Days</p>
+                <p class="price">$799</p>
+                <button class="button8"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards">
+                <img src="/assets/eiffeltower.jpg" alt="paris, france" class="img3">
+                <p class="name">Paris, France</p>
+                <p class="description">5 - 6 Days</p>
+                <p class="price">$1,299</p>
+                <button class="button8"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards">
+                <img src="/assets/bigben.jpg" alt="london, united kingdom" class="img3">
+                <p class="name">London, UK</p>
+                <p class="description">5 - 6 Days</p>
+                <p class="price">$1,599</p>
+                <button class="button8"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards">
+                <img src="/assets/newyorkcity.jpg" alt="new york, united states" class="img3">
+                <p class="name">New York, USA</p>
+                <p class="description">4 - 5 Days</p>
+                <p class="price">$1,499</p>
+                <button class="button8"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="foot">
+            <article class="quicklinks">
+              <h3>Quick Links</h3>
+              <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="./destination.html">Destinations</a></li>
+                <li><a href="./booking.html">Booking</a></li>
+                <li><a href="./about.html">About</a></li>
+              </ul>
+            </article>
+            <article class="desti">
+                <h3>Destinations</h3>
+                <ul>
+                    <li><a href="./destination.html#paris">Paris</a></li>
+                    <li><a href="./destination.html#tokyo">Tokyo</a></li>
+                    <li><a href="./destination.html#newyork">New York</a></li>
+                    <li><a href="./destination.html#sydney">Sydney</a></li>
+                    <li><a href="./destination.html#london">London</a></li>
+                </ul>
+            </article>
+            <article class="package">
+                <h3>Packages</h3>
+                <ul>
+                    <li><a href="./destination.html#populardestinations">Beach Getaway</a></li>
+                    <li><a href="./destination.html#adventuretrips">Mountain Adventure</a></li>
+                    <li><a href="./destination.html#budgetfriendlytrips">City Exploration</a></li>
+                    <li><a href="./destination.html#holidaytrips">Cruise Experience</a></li>
+                    <li><a href="./destination.html#adventuretrips">Safari Expedition</a></li>
+                </ul>
+            </article>
+            <article class="contact-us">
+                <h3>Contact Us</h3>
+                <p>Have questions? Get in touch with us!</p>
+                <ul>
+                    <li><a href="mailto:example@email.com">Email: example@email.com</a></li>
+                    <li><a href="tel:+11234567890">Phone: +1 (123) 456-7890</a></li>
+                </ul>
+            </article>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Style+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styledestination.css">
+</head>
+<body>
+    <header class="head">
+        <div class="logo">
+            <a href="../index.html" class="logo-link">
+                <img src="/assets/travellogo1.png" alt="logo of the travel website" class="logo">
+            </a>
+        </div>
+        <nav class="navi">
+            <input type="checkbox" name="nav" id="nav-toggle">
+            <label for="nav-toggle" class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+            <div class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="./destination.html">Destination</a>
+                <a href="./booking.html">Booking</a>
+                <a href="./about.html">About</a>
+            </div>
+            <div class="button14">
+                <button>Sign-in</button>
+            </div>
+        </nav>
+    </header>
+    <section class="hero">
+        <h1>Explore Beyond Borders</h1>
+        <p>Explore handpicked destinations across the globe, from hidden cultural gems to iconic natural wonders. Browse local highlights, seasonal guides, and curated experiences to find the place calling your name.</p>
+        
+    </section>
+    <section class="filter">
+        <input type="checkbox" name="filter" id="filter-toggle">
+            <label for="filter-toggle" class="hamburger1">
+                <i class="fa-solid fa-filter"></i>
+            </label>
+        <div class="filters">
+            <a class="filter2" href="./destination.html#budgetfriendlytrips">Budget-Friendly Trips</a>
+            <a class="filter2" href="./destination.html#populardestinations">Popular Destinations</a>
+            <a class="filter2" href="./destination.html#adventuretrips">Adventure Trips</a>
+            <a class="filter2" href="./destination.html#holidaytrips">Holiday Trips</a>
+            <a class="filter2" href="./destination.html#ourpackages">Our Packages</a>
+        </div>
+    </section>
+    <section class="budgetfriendly" id="budgetfriendlytrips">
+        <h2 class="text1">Budget Friendly Trips</h2>
+        <p class="text2">Explore amazing destinations without breaking the bank. Our budget-friendly options offer incredible value for your money.</p>
+        <div class="destination1">
+            <article class="destinationcards1" id="sydney">
+                <img src="/assets/sydney.jpg" alt="sydney, australia" class="img2">
+                <p class="name">Sydney, Australia</p>
+                <p class="description">6 - 7 Days</p>
+                <p class="price">$799</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards1" id="paris">
+                <img src="/assets/eiffeltower.jpg" alt="eiffel tower in paris, france" class="img2">
+                <p class="name">Paris, France</p>
+                <p class="description">5 - 6 Days</p>
+                <p class="price">$1,299</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards1" id="london">
+                <img src="/assets/bigben.jpg" alt="big ben in london, united kingdom" class="img2">
+                <p class="name">London, UK</p>
+                <p class="description">5 - 6 Days</p>
+                <p class="price">$1,599</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards1" id="newyork">
+                <img src="/assets/newyorkcity.jpg" alt="new york city in night time, united states" class="img2">
+                <p class="name">New York, USA</p>
+                <p class="description">4 - 5 Days</p>
+                <p class="price">$1,499</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+        </div>
+    </section>
+    <section class="populardestination" id="populardestinations">
+        <h2>Popular Destinations</h2>
+        <p class="text2">Explore the world's most sought-after locations, handpicked for unforgettable views, rich culture, and iconic experiences.</p>
+        <div class="destination2">
+            <article class="destinationcards2">
+                <img src="/assets/hawaiicity.jpg" alt="hawaii island, usa" class="img2">
+                <p class="name">Hawaii, USA</p>
+                <p class="description">6 - 7 Days</p>
+                <p class="price">$1,999</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards2">
+                <img src="/assets/bali.jpg" alt="bali island, indonesia" class="img2">
+                <p class="name">Bali, Indonesia</p>
+                <p class="description">1 Week</p>
+                <p class="price">$1,299</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards2">
+                <img src="/assets/zurich,switzerland.jpg" alt="zurich, switzerland" class="img2">
+                <p class="name">Zurich, Switzerland</p>
+                <p class="description">1 Week</p>
+                <p class="price">$2,499</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards2" id="tokyo">
+                <img src="/assets/japan1.jpg" alt="tokyo, japan" class="img2">
+                <p class="name">Tokyo, Japan</p>
+                <p class="description">1 - 2 Week</p>
+                <p class="price">$2,199</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards2">
+                <img src="/assets/rome,italy.jpg" alt="rome, italy" class="img2">
+                <p class="name">Rome, Italy</p>
+                <p class="description">1 Week</p>
+                <p class="price">$1,899</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards2">
+                <img src="/assets/santorini,greece.jpg" alt="santorini, greece" class="img2">
+                <p class="name">Santorini, Greece</p>
+                <p class="description">9 - 10 Days</p>
+                <p class="price">$1,699</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards2">
+                <img src="/assets/switzerland1.jpg" alt="switzerland" class="img2">
+                <p class="name">Alps, Switzerland</p>
+                <p class="description">1 Week</p>
+                <p class="price">$2,999</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards2">
+                <img src="/assets/shanghai2.jpg" alt="shanghai, china" class="img2">
+                <p class="name">Shanghai, China</p>
+                <p class="description">1 - 2 Week</p>
+                <p class="price">$1,699</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+        </div>
+    </section>
+    <section class="ads1">
+        <p><span>Special Offer: </span>Save up to 20% on selected trips!</p>
+        <button class="button1">
+            <a href="./destination.html#destination" class="submit">Book your trip</a>
+        </button>
+    </section>
+    <section class="adventuretrips" id="adventuretrips">
+        <h2>Adventure Trips</h2>
+        <p class="text2">Step off the beaten path with thrilling journeys built for explorers who crave adrenaline, rugged landscapes, and bold discoveries.</p>
+        <div class="adventure">
+            <article class="destinationcards3">
+                <img src="/assets/safarikenya2.jpg" alt="safari in kenya" class="img2">
+                <p class="name">Safari Adventure</p>
+                <p class="description">6 Days - Kenya</p>
+                <p class="price">$1,499</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards3">
+                <img src="/assets/nepal.jpg" alt="nepal" class="img2">
+                <p class="name">Mountain Trekking</p>
+                <p class="description">5 Days - Nepal</p>
+                <p class="price">$1,199</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards3">
+                <img src="/assets/swissalps.jpg" alt="apls mountain, switzerland" class="img2">
+                <p class="name">Mountain Climbing</p>
+                <p class="description">5 Days - Switzerland</p>
+                <p class="price">$1,799</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards3">
+                <img src="/assets/montblanc.jpg" alt="mont blanc, france" class="img2">
+                <p class="name">Mountain Montblanc</p>
+                <p class="description">5 Days - France</p>
+                <p class="price">$1,999</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+        </div>
+    </section>
+    <section class="ads2">
+        <p>Adventure Awaits: Book your next adventure!</p>
+        <button class="button1">
+            <a href="./destination.html#destination" class="submit">Book your trip</a>
+        </button>
+    </section>
+    <section class="holidaytrips" id="holidaytrips">
+        <h2>Holiday Trips</h2>
+        <p class="text2">Unwind and recharge with stress-free getaways designed for quality time, relaxation, and memorable moments with the people you love.</p>
+        <div class="holiday">
+            <article class="destinationcards4">
+                <img src="/assets/iceland.jpg" alt="iceland" class="img2">
+                <p class="name">Holiday Paradise</p>
+                <p class="description">6 Days - Iceland</p>
+                <p class="price">$1,499</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards4">
+                <img src="/assets/finland.jpg" alt="finland" class="img2">
+                <p class="name">Holiday Seasons</p>
+                <p class="description">5 Days - Finland</p>
+                <p class="price">$1,299</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards4">
+                <img src="/assets/germany.jpg" alt="germany" class="img2">
+                <p class="name">Holiday Getaway</p>
+                <p class="description">5 Days - Germany</p>
+                <p class="price">$1,199</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards4">
+                <img src="/assets/norway.jpg" alt="norway" class="img2">
+                <p class="name">Holiday Retreat</p>
+                <p class="description">6 Days - Norway</p>
+                <p class="price">$1,399</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+        </div>
+    </section>
+    <section class="packages" id="ourpackages">
+        <h2>Our Packages</h2>
+        <p class="text2">Choose from thoughtfully curated travel plans tailored to fit your schedule, budget, and dream itinerary—with every detail handled for you.</p>
+        <div class="packagesoffer">
+            <article class="packagecards">
+                <img src="/assets/norway1.jpg" alt="norway" class="img2">
+                <p class="name">Solo Trip</p>
+                <p class="description">Norway</p>
+                <p class="price">$999</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="packagecards">
+                <img src="/assets/iceland2.jpg" alt="iceland" class="img2">
+                <p class="name">Group Tour</p>
+                <p class="description">Iceland</p>
+                <p class="price">$1,499</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="packagecards">
+                <img src="/assets/germany1.jpg" alt="germany" class="img2">
+                <p class="name">Family Vacation</p>
+                <p class="description">Germany</p>
+                <p class="price">$1,999</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="packagecards">
+                <img src="/assets/newyorkcity.jpg" alt="newyork city" class="img2">
+                <p class="name">Business Trip</p>
+                <p class="description">New York City</p>
+                <p class="price">$2,499</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+        </div>
+    </section>
+    <section class="activities">
+        <h2>Activities we cover in our trips</h2>
+        <p class="text2">From guided cultural tours and scenic treks to water sports and local culinary tastings, discover the experiences waiting on every itinerary.</p>
+        <div class="activity">
+            <article class="destinationcards">
+                <img src="/assets/sightseeing.jpg" alt="sightseeing at paisa tower" class="image5">
+                <p class="named">Sightseeing</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards">
+                <img src="/assets/paragliding.jpg" alt="paragliding at the mountains of Canada" class="image5">
+                <p class="named">Paragliding</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards">
+                <img src="/assets/historicheritage1.jpg" alt="acropolis, greece" class="image5">
+                <p class="named">Historic Heritage</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+            <article class="destinationcards">
+                <img src="/assets/localculture.jpg" alt="experiencing local culture at nepal" class="image5">
+                <p class="named">Local Culture</p>
+                <button class="button4"><a href="./booking.html#booking">Book Now</a></button>
+            </article>
+        </div>
+        
+    </section>
+    <footer class="footer">
+        <div class="foot">
+            <article class="quicklinks">
+              <h3>Quick Links</h3>
+              <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="./destination.html">Destinations</a></li>
+                <li><a href="./booking.html">Booking</a></li>
+                <li><a href="./about.html">About</a></li>
+              </ul>
+            </article>
+            <article class="desti">
+                <h3>Destinations</h3>
+                <ul>
+                    <li><a href="./destination.html#paris">Paris</a></li>
+                    <li><a href="./destination.html#tokyo">Tokyo</a></li>
+                    <li><a href="./destination.html#newyork">New York</a></li>
+                    <li><a href="./destination.html#sydney">Sydney</a></li>
+                    <li><a href="./destination.html#london">London</a></li>
+                </ul>
+            </article>
+            <article class="package">
+                <h3>Packages</h3>
+                <ul>
+                    <li><a href="./destination.html#populardestinations">Beach Getaway</a></li>
+                    <li><a href="./destination.html#adventuretrips">Mountain Adventure</a></li>
+                    <li><a href="./destination.html#budgetfriendlytrips">City Exploration</a></li>
+                    <li><a href="./destination.html#holidaytrips">Cruise Experience</a></li>
+                    <li><a href="./destination.html#adventuretrips">Safari Expedition</a></li>
+                </ul>
+            </article>
+            <article class="contact-us">
+                <h3>Contact Us</h3>
+                <p>Have questions? Get in touch with us!</p>
+                <ul>
+                    <li><a href="mailto:example@email.com">Email: example@email.com</a></li>
+                    <li><a href="tel:+11234567890">Phone: +1 (123) 456-7890</a></li>
+                </ul>
+            </article>
+        </div>
+    </footer>
+</body>
+</html>

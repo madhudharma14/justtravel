@@ -1,0 +1,2134 @@
+body {
+    background: white;
+    color: #1A1D20;
+    overflow-x: clip;
+    font-family: 'Montserrat', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+.head {
+    position: relative;
+    height: 65px;
+    display: flex;
+    background-color: white;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+}
+
+.logo {
+    height: 50px;
+    width: auto;
+    padding-left: 40px;
+}
+
+
+.navi {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 100px;
+}
+
+.navi:last-child {
+    padding-right: 20px;
+}
+
+.navi a {
+    text-decoration: none;
+    color: #2b1d0c;
+    padding: 20px;    
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.navi a:last-child {
+    margin-right: 20px;
+}
+
+a:hover {
+    color: #58C0D8;
+    cursor: pointer;
+}
+
+#nav-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+    color: #58C0D8;
+}
+
+.hero {
+    height: 650px;
+    width: 100%;
+    color: white;
+    background-image: radial-gradient(circle, rgba(16, 24, 38, 0.52) 0%, rgba(16, 24, 38, 0.25) 75%), url(/assets/dolomitiitalyhero2.jpg);
+    background-position: bottom;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.hero h1 {
+    text-align: center;
+    padding-top: 200px;
+    font-size: 54px;
+    backdrop-filter: rgba(16, 24, 38, 0,38);
+}
+
+.hero p {
+    text-align: center;
+    padding-top: 30px;
+    margin-left: 20%;
+    margin-right: 20%;
+    line-height: 1.4;
+}
+
+
+.button14 button {
+    background-color: #022D4A;
+    height: 35px;
+    width: 100px;
+    border: 1px solid #022D4A;
+    border-radius: 15px;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.button14 button:hover {
+    background-color: #58C0D8;
+    color: white;
+    font-size: 16px;
+    border: 1px solid #58C0D8;
+}
+
+
+.filter {
+    height: 100px;
+    width: 100%;
+    margin-bottom: 40px; 
+}
+
+.filters {
+    display: flex;
+    flex-direction: row;
+    padding-top: 20px;
+    justify-content: center;
+    align-items: center;
+    column-gap: 20px;
+}
+
+.filters a {
+    text-decoration: none;
+    color: #2b1d0c;
+    padding: 20px;    
+    font-weight: 600;
+    font-size: 18px;
+    color: black;
+}
+
+
+#filter-toggle {
+    display: none;
+}
+
+.hamburger1 {
+    display: none;
+    color: #58C0D8;
+    font-size: 26px;
+    cursor: pointer;
+    padding: 10px 20px;
+}
+
+.filters a:hover {
+    color: #58C0D8;
+    cursor: pointer;
+}
+
+.img2 {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.budgetfriendly {
+    height: 500px;
+    width: 100%;
+}
+
+.destination1 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 20px;
+    margin-right: 110px;
+    margin-left: 110px;
+}
+
+.destinationcards1 {
+    height: 330px;
+    width: 280px;
+    border-radius: 10px;
+    background-color: #F9F6F2;
+    border: 2px solid #1A1D20;
+}
+
+.destinationcards1:hover {
+    box-shadow: 0px 0px 3px 3px rgb(128, 128, 128, 0.3);
+}
+
+.text1 {
+    margin-left: 110px;
+    margin-bottom: 20px;
+}
+
+.text2 {
+    margin-left: 110px;
+    margin-bottom: 40px;
+}
+
+.populardestination {
+    height: auto;
+    width: 100%;
+}
+
+
+.destination2 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 20px;
+    margin-right: 110px;
+    margin-left: 110px;
+    row-gap: 30px;
+}
+
+.destinationcards2 {
+    height: 330px;
+    width: 280px;
+    border-radius: 10px;
+    border: 2px solid #1A1D20;
+    background-color: #F9F6F2;
+}
+
+.destinationcards2:hover {
+    box-shadow: 0px 0px 3px 3px rgb(128, 128, 128, 0.3);
+}
+
+.populardestination h2 {
+    margin-left: 110px;
+    margin-bottom: 20px;
+}
+
+.ads1 { 
+    text-align: center;
+    padding-top: 50px;
+    height: 200px;
+    width: 100%;
+    background-image: url(/assets/adsimagegemini3.png);
+    color: white;
+    font-weight: bold;
+    font-size: 24px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+
+.ads1 a {
+    text-decoration: none;
+    color: black;
+}
+
+.ads2 a {
+    text-decoration: none;
+    color: black;
+}
+
+.button1 {
+    height: 50px;
+    width: 250px;
+    background-color: #F7D57C;
+    border: 1px solid #F7D57C;
+    border-radius: 20px;
+    font-size: 17px;
+    margin-top: 30px;
+}
+
+.button1:hover {
+    background-color: #58C0D8;
+    border: 1px solid #58C0D8;
+    border-radius: 20px;
+    font-size: 18px;
+}
+
+.button1:hover a {
+    color: white;
+}
+
+
+span {
+    text-decoration: underline;
+}
+
+.ads2 { 
+    text-align: center;
+    padding-top: 50px;
+    height: 200px;
+    width: 100%;
+    background-image: url(/assets/adsimagegemini2.png);
+    color: white;
+    font-weight: bold;
+    font-size: 24px;
+    margin-bottom: 50px;
+}
+
+
+.adventuretrips {
+    height: 500px;
+    width: 100%;
+}
+.adventuretrips h2 {
+    margin-left: 110px;
+    margin-bottom: 20px;
+}
+
+.adventure {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 20px;
+    margin-right: 110px;
+    margin-left: 110px;
+}
+
+.destinationcards3 {
+    height: 330px;
+    width: 280px;
+    border-radius: 10px;
+    border: 2px solid #1A1D20;
+    background-color: #F9F6F2;
+}
+
+
+.destinationcards3:hover {
+    box-shadow: 0px 0px 3px 3px rgb(128, 128, 128, 0.3);
+}
+
+.holidaytrips {
+    height: 500px;
+    width: 100%;
+}
+
+.holidaytrips h2 {
+    margin-left: 110px;
+    margin-bottom: 20px;
+}
+
+.holiday {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 20px;
+    margin-right: 110px;
+    margin-left: 110px;
+}
+
+.destinationcards4 {
+    height: 330px;
+    width: 280px;
+    border: 2px solid #1A1D20;
+    background-color: #F9F6F2;
+    border-radius: 10px;
+}
+
+.destinationcards4:hover {
+    box-shadow: 0px 0px 3px 3px rgb(128, 128, 128, 0.3);
+}
+
+.packages {
+    height: 500px;
+    width: 100%;
+}
+
+.packages h2 {
+    margin-left: 110px;
+    margin-bottom: 20px;
+}
+
+.packagesoffer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 20px;
+    margin-right: 110px;
+    margin-left: 110px;
+}
+
+
+.packagecards {
+    height: 330px;
+    width: 280px;
+    border: 2px solid #1A1D20;
+    border-radius: 10px;
+    background-color: #F9F6F2;
+}
+
+
+.packagecards:hover {
+    box-shadow: 0px 0px 3px 3px rgb(128, 128, 128, 0.3);
+}
+
+
+.image5 {
+    display: block;
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+
+
+.activities h2{
+    margin-left: 110px;
+    padding-bottom: 20px;
+    padding-top: 40px;
+}
+.activities {
+    height: 580px;
+    width: 100%;
+    background-color: rgb(162, 233, 250, 0.5);
+}
+
+.activity {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 20px;
+    margin-right: 110px;
+    margin-left: 110px;
+}
+
+.destinationcards {
+    height: 350px;
+    width: 280px;
+    border: 2px solid #1A1D20;
+    background-color: #F9F6F2;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.destinationcards:hover {
+    box-shadow: 0px 0px 3px 3px rgb(128, 128, 128, 0.5);
+}
+
+
+.named {
+    font-weight: bold;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.name {
+    font-weight: bold;
+    text-align: center;
+    padding-top: 5px;
+}
+
+.description {
+    padding-top: 5px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.price {
+    font-size: 14px;
+    text-align: center;
+    padding-top: 5px;
+}
+
+
+
+.button4 {
+    height: 30px;
+    width: 100px;
+    margin-left: 85px;
+    margin-top: 10px;
+    background-color: #F7D57C;
+    border: 1px solid #F7D57C;
+    border-radius: 10px;
+}
+
+.button4 a {
+    font-size: 14px;
+    text-decoration: none;
+    color: black;
+}
+
+
+.button4:hover a {
+    font-size: 15px;
+    color: white;
+}
+.button4:hover {
+    background-color: #58C0D8;
+    border: 1px solid #58C0D8;
+    border-radius: 10px;
+
+}
+
+
+.footer {
+    height: 350px;
+    width: 100%;
+    background-color: #022D4A;
+}
+
+.foot {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    place-items: center;
+}
+
+.foot:first-child {
+    margin-left: 50px;
+}
+
+.foot:last-child {
+    margin-right: 130px;
+}
+.foot ul li {
+    list-style: none;
+}
+
+.foot ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.foot a:hover {
+    color: #58C0D8;
+}
+
+.foot h3 {
+    color: white;
+    font-size: 20px;
+}
+
+.contact-us p {
+    color: white;
+}
+
+
+.quicklinks {
+    padding-top: 66px;
+}
+
+.quicklinks ul li {
+    padding-top: 10px;
+}
+
+.desti {
+    padding-top: 90px;
+}
+
+.desti ul li {
+    padding-top: 10px;
+}
+
+
+.package {
+    padding-top: 90px;
+}
+
+.package ul li {
+    padding-top: 10px;
+}
+
+
+.contact-us {
+    padding-top: 30px;
+}
+
+.contact-us p, .contact-us ul li {
+    padding-top: 10px;
+}
+
+@media (max-width: 320.98px) {
+    .head {
+    padding: 0;
+    height: 50px;
+}
+
+.logo {
+    height: 35px;
+    width: auto;
+    margin-left: 0px;
+    margin-right: 0px;
+    padding-left: 10px;
+}
+
+
+.navi {
+    padding-right: 0;
+    gap: 12px;
+}
+
+
+.nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #58C0D8;
+    padding: 16px;
+    gap: 8px;
+    z-index: 10;
+}
+
+.navi a {
+    font-size: 16px;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.navi a:last-child {
+    margin-right: 0px;
+}
+
+a:hover {
+    color: white;
+    cursor: pointer;
+}
+
+#nav-toggle {
+    display: none;
+}
+
+#nav-toggle:checked ~ .nav-links {
+    display: flex;
+}
+
+.hamburger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.hamburger i {
+    font-size: 22px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-right: 0px;
+}
+
+
+.button14 button {
+    margin-right: 0px;
+    display: none;
+}
+.button14 button {
+    display: none;
+    background-color: #022D4A;
+    height: 30px;
+    width: 60px;
+    border: 1px solid #022D4A;
+    border-radius: 15px;
+    color: white;
+    font-weight: bold;
+    font-size: 10px;
+}
+
+.button14 button:hover {
+    background-color: #58C0D8;
+    color: white;
+    font-size: 12px;
+    border: 1px solid #58C0D8;
+}
+
+.hero {
+    height: 650px;
+    width: 100%;
+}
+.hero h1 {
+    font-size: 30px;
+    margin-left: 0;
+    padding-left: 28px;
+    text-align: center;
+}
+
+.hero p {
+    width: 100%;
+    font-size: 12px;
+    margin-left: 0px;
+    text-align: center;
+    margin-right: 50px;
+    padding-left: 30px;
+    padding-right: 30px;
+    line-height: 1.3;
+}
+.head {
+    padding: 0;
+    height: 50px;
+}
+
+.logo {
+    height: 35px;
+    width: auto;
+    margin-left: 0px;
+    margin-right: 0px;
+    padding-left: 10px;
+}
+
+
+.navi {
+    padding-right: 0;
+    gap: 12px;
+}
+
+
+.nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #58C0D8;
+    padding: 16px;
+    gap: 8px;
+    z-index: 10;
+}
+
+.navi a {
+    font-size: 16px;
+    padding: 10px 0;
+}
+
+.navi a:last-child {
+    margin-right: 0px;
+}
+
+a:hover {
+    color: white;
+    cursor: pointer;
+}
+
+#nav-toggle {
+    display: none;
+}
+
+#nav-toggle:checked ~ .nav-links {
+    display: flex;
+}
+
+.hamburger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.hamburger i {
+    font-size: 24px;
+    padding-top: 20px;
+    margin-right: 0px;
+    padding-bottom: 20px;
+}
+
+.filter {
+    display: none;
+    padding-right: 0;
+    gap: 12px;
+    position: relative;
+}
+
+.filters {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #022D4A;
+    padding: 16px;
+    gap: 8px;
+    z-index: 10;
+}
+
+.filters a {
+    color: white;
+    font-size: 16px;
+    padding: 10px 0;
+    text-align: center;
+}
+#filter-toggle {
+    display: none;
+}
+
+#filter-toggle:checked ~ .filters {
+    display: flex;
+}
+
+.hamburger1 {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    cursor: pointer;
+}
+
+.hamburger1 i {
+    font-size: 24px;
+    padding-top: 20px;
+    margin-right: 40px;
+    padding-bottom: 20px;
+}
+
+.hero {
+        height: 650px;
+        width: 100%;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .hero p {
+        font-size: 12px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    
+    .budgetfriendly, .populardestination, .adventuretrips, .holidaytrips, .packages, .activities {
+    height: auto;
+    width: 100%;
+}
+
+.budgetfriendly h2, .populardestination h2, .adventuretrips h2, .holidaytrips h2, .packages h2, .activities h2 {
+    margin-left: 0px;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.text1 {
+    margin-left: 110px;
+    margin-bottom: 20px;
+}
+
+.text2 {
+    margin-left: 0px;
+    margin-bottom: 40px;
+}
+
+
+.text2 {
+    margin-left: 0px;
+    padding-left: 30px;
+    padding-right: 30px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.destination1, .destination2, .adventure, .holiday, .packagesoffer, .activity {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: 20px;
+    padding-inline: 16px;
+    margin-inline: auto;
+    margin-left: 0px;
+}
+
+
+.destinationcards1, .destinationcards2, .destinationcards3, .destinationcards4, .packagecards { 
+    height: 310px;
+    width: 250px;
+    border-radius: 10px;
+    border: 2px solid #1A1D20;
+    background-color: #F9F6F2;
+}
+
+.img2 {
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.destinationcards {
+    height: 330px;
+    width: 250px;
+    border: 2px solid #1A1D20;
+    background-color: #F9F6F2;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+.image5 {
+    display: block;
+    height: 230px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+
+.button4 {
+    height: 30px;
+    width: 100px;
+    margin-left: 75px;
+    margin-top: 10px;
+    background-color: #F7D57C;
+    border: 1px solid #F7D57C;
+    border-radius: 10px;
+}
+
+    .footer {
+    height: auto;
+    width: 100%;
+    background-color: #022D4A;
+    padding-bottom: 60px;
+}
+
+.adventuretrips {
+    padding-bottom: 50px;
+}
+
+.activities h2 {
+    padding-right: 30px;
+    padding-left: 30px;
+}
+
+.activities {
+    padding-bottom: 50px;
+}
+
+
+.button1 {
+    height: 40px;
+    width: 200px;
+    background-color: #F7D57C;
+    border: 1px solid #F7D57C;
+    border-radius: 15px;
+    font-size: 14px;
+    margin-top: 30px;
+}
+.adventuretrips, .holidaytrips, .packages, .activities {
+    padding-bottom: 50px;
+}
+
+.foot {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    place-items: center;
+    text-align: center;
+
+}
+
+
+.foot h3 {
+    color: white;
+    font-size: 18px;
+}
+
+.foot:first-child {
+    margin-left: 0px;
+}
+
+.foot:last-child {
+    margin-right: 0px;
+}
+
+
+.quicklinks {
+    padding-top: 66px;
+}
+
+.desti {
+    padding-top: 60px;
+}
+
+.package {
+    padding-top: 60px;
+}
+.contact-us {
+    padding-top: 60px;
+}
+
+
+}
+
+@media (min-width: 321px) and (max-width: 480.98px) {
+
+.head {
+    padding: 0;
+    height: 50px;
+}
+
+.logo {
+    height: 40px;
+    width: auto;
+    margin-left: 0px;
+    margin-right: 0px;
+    padding-left: 10px;
+}
+
+
+.navi {
+    padding-right: 0;
+    gap: 12px;
+}
+
+
+.nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #58C0D8;
+    padding: 16px;
+    gap: 8px;
+    z-index: 10;
+}
+
+.navi a {
+    font-size: 16px;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.navi a:last-child {
+    margin-right: 0px;
+}
+
+a:hover {
+    color: white;
+    cursor: pointer;
+}
+
+#nav-toggle {
+    display: none;
+}
+
+#nav-toggle:checked ~ .nav-links {
+    display: flex;
+}
+
+.hamburger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.hamburger i {
+    font-size: 24px;
+    padding-top: 20px;
+    margin-right: 10px;
+    padding-bottom: 20px;
+}
+
+.button14 button {
+    margin-right: 0px;
+}
+.button14 button {
+    background-color: #022D4A;
+    height: 35px;
+    width: 80px;
+    border: 1px solid #022D4A;
+    border-radius: 15px;
+    color: white;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.button14 button:hover {
+    background-color: #58C0D8;
+    color: white;
+    font-size: 14px;
+    border: 1px solid #58C0D8;
+}
+
+.filter {
+    display: none;
+    padding-right: 0;
+    gap: 12px;
+    position: relative;
+}
+
+.filters {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #022D4A;
+    padding: 16px;
+    gap: 8px;
+    z-index: 10;
+}
+
+.filters a {
+    display: none;
+    color: white;
+    font-size: 16px;
+    text-align: center;
+}
+#filter-toggle {
+    display: none;
+}
+
+#filter-toggle:checked ~ .filters {
+    display: flex;
+}
+
+.hamburger1 {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    cursor: pointer;
+}
+
+.hamburger1 i {
+    font-size: 24px;
+    padding-top: 20px;
+    margin-right: 40px;
+    padding-bottom: 20px;
+}
+
+.hero {
+        height: 650px;
+        width: 100%;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .hero p {
+        font-size: 12px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    
+    .budgetfriendly, .populardestination, .adventuretrips, .holidaytrips, .packages, .activities {
+    height: auto;
+    width: 100%;
+}
+
+.budgetfriendly h2, .populardestination h2, .adventuretrips h2, .holidaytrips h2, .packages h2, .activities h2 {
+    margin-left: 0px;
+    text-align: center;
+    padding-top: 50px;
+}
+
+
+
+.text2 {
+    margin-left: 0px;
+    padding-left: 30px;
+    padding-right: 30px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.destination1, .destination2, .adventure, .holiday, .packagesoffer, .activity {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: 20px;
+    padding-inline: 16px;
+    margin-inline: auto;
+    margin-left: 0px;
+}
+
+
+.destinationcards1, .destinationcards2, .destinationcards3, .destinationcards4, .packagecards { 
+    height: 310px;
+    width: 250px;
+    border-radius: 10px;
+    border: 2px solid #1A1D20;
+    background-color: #F9F6F2;
+}
+
+.img2 {
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.destinationcards {
+    height: 330px;
+    width: 250px;
+    border: 2px solid #1A1D20;
+    background-color: #F9F6F2;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.adventuretrips, .holidaytrips, .packages, .activities {
+    padding-bottom: 50px;
+}
+
+.image5 {
+    display: block;
+    height: 230px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+
+.button4 {
+    height: 30px;
+    width: 100px;
+    margin-left: 75px;
+    margin-top: 10px;
+    background-color: #F7D57C;
+    border: 1px solid #F7D57C;
+    border-radius: 10px;
+}
+
+
+.button1 {
+    height: 40px;
+    width: 200px;
+    background-color: #F7D57C;
+    border: 1px solid #F7D57C;
+    border-radius: 15px;
+    font-size: 14px;
+    margin-top: 30px;
+}
+
+
+
+    .footer {
+    height: auto;
+    width: 100%;
+    background-color: #022D4A;
+    padding-bottom: 60px;
+}
+
+
+
+.foot {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    place-items: center;
+    text-align: center;
+
+}
+
+
+.foot h3 {
+    color: white;
+    font-size: 18px;
+}
+
+.foot:first-child {
+    margin-left: 0px;
+}
+
+.foot:last-child {
+    margin-right: 0px;
+}
+
+
+.quicklinks {
+    padding-top: 66px;
+}
+
+.desti {
+    padding-top: 60px;
+}
+
+.package {
+    padding-top: 60px;
+}
+.contact-us {
+    padding-top: 60px;
+}
+
+
+
+
+
+
+}
+
+@media (min-width: 481px) and (max-width: 575.98px) {
+.head {
+    padding: 0;
+    height: 50px;
+}
+
+.logo {
+    height: 44px;
+    width: auto;
+    margin-left: 0px;
+    margin-right: 0px;
+    padding-left: 20px;
+}
+
+
+.navi {
+    padding-right: 0;
+    gap: 12px;
+}
+
+
+.nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #58C0D8;
+    padding: 16px;
+    gap: 8px;
+    z-index: 10;
+}
+
+.navi a {
+    font-size: 16px;
+    text-align: center;
+}
+
+.navi a:last-child {
+    margin-right: 0px;
+}
+
+a:hover {
+    color: white;
+    cursor: pointer;
+}
+
+#nav-toggle {
+    display: none;
+}
+
+#nav-toggle:checked ~ .nav-links {
+    display: flex;
+}
+
+.hamburger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.hamburger i {
+    font-size: 24px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-right: 30px;
+}
+
+.filter {
+    display: none;
+    padding-right: 0;
+    gap: 12px;
+    position: relative;
+}
+
+.filters {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #022D4A;
+    padding: 16px;
+    gap: 8px;
+    z-index: 10;
+}
+
+.filters a {
+    color: white;
+}
+#filter-toggle {
+    display: none;
+}
+
+#filter-toggle:checked ~ .filters {
+    display: flex;
+}
+
+.hamburger1 {
+    display: none;
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    cursor: pointer;
+}
+
+.hamburger1 i {
+    font-size: 24px;
+    padding-top: 20px;
+    margin-right: 40px;
+    padding-bottom: 20px;
+}
+
+
+    .budgetfriendly, .populardestination, .adventuretrips, .holidaytrips, .packages, .activities {
+    height: auto;
+    width: 100%;
+}
+
+.budgetfriendly h2, .populardestination h2, .adventuretrips h2, .holidaytrips h2, .packages h2, .activities h2 {
+    margin-left: 0px;
+    padding-left: 60px;
+    padding-top: 50px;
+}
+
+.text2 {
+    margin-left: 0px;
+    padding-left: 60px;
+    padding-right: 60px;
+    margin-bottom: 40px;
+}
+
+.destination1, .destination2, .adventure, .holiday, .packagesoffer, .activity {
+    display: grid;
+    grid-template-columns: repeat(1, max-content);
+    justify-content: center;
+    column-gap: 30px;
+    row-gap: 30px;
+    margin: 0px;
+    padding-bottom: 50px;
+}
+
+
+.destinationcards1, .destinationcards2, .destinationcards3, .destinationcards4, .packagecards { 
+    height: 310px;
+    width: 250px;
+    border-radius: 10px;
+    border: 2px solid #1A1D20;
+    background-color: #F9F6F2;
+}
+
+.img2 {
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.destinationcards {
+    height: 330px;
+    width: 250px;
+    border: 2px solid #1A1D20;
+    background-color: #F9F6F2;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+
+.image5 {
+    display: block;
+    height: 230px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+
+.button4 {
+    height: 30px;
+    width: 100px;
+    margin-left: 75px;
+    margin-top: 10px;
+    background-color: #F7D57C;
+    border: 1px solid #F7D57C;
+    border-radius: 10px;
+}
+
+.footer {
+    height: auto;
+    width: 100vw;
+    background-color: #022D4A;
+    padding-bottom: 60px;
+}
+
+
+
+.foot {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    place-items: center;
+    text-align: center;
+
+}
+
+
+.foot:first-child {
+    margin-left: 0px;
+}
+
+.foot:last-child {
+    margin-right: 0px;
+}
+
+
+.quicklinks {
+    padding-top: 66px;
+}
+
+.desti {
+    padding-top: 60px;
+}
+
+.package {
+    padding-top: 60px;
+}
+.contact-us {
+    padding-top: 60px;
+}
+
+.hero {
+        height: 650px;
+        width: 100%;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .hero p {
+        font-size: 12px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+
+}
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+
+    .head {
+    padding: 0;
+}
+
+.logo {
+    height: 44px;
+    width: auto;
+    margin-left: 0;
+}
+
+
+.navi {
+    padding-right: 0;
+    gap: 12px;
+}
+
+.nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #58C0D8;
+    padding: 16px;
+    gap: 8px;
+    z-index: 10;
+}
+
+.navi a {
+    font-size: 16px;
+    text-align: center;
+}
+
+.navi a:last-child {
+    margin-right: 0px;
+}
+
+a:hover {
+    color: white;
+    cursor: pointer;
+}
+
+#nav-toggle {
+    display: none;
+}
+
+#nav-toggle:checked ~ .nav-links {
+    display: flex;
+}
+
+.hamburger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.hamburger i {
+    font-size: 24px;
+    padding-top: 20px;
+    margin-right: 40px;
+    padding-bottom: 20px;
+}
+
+.filter {
+    display: none;
+    padding-right: 0;
+    gap: 12px;
+    position: relative;
+}
+
+.filters {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #022D4A;
+    padding: 16px;
+    gap: 8px;
+    z-index: 10;
+}
+
+.filters a {
+    display: none;
+    color: white;
+    font-size: 16px;
+    text-align: center;
+}
+#filter-toggle {
+    display: none;
+}
+
+#filter-toggle:checked ~ .filters {
+    display: flex;
+}
+
+.hamburger1 {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    cursor: pointer;
+}
+
+.hamburger1 i {
+    display: none;
+    font-size: 24px;
+    padding-top: 20px;
+    margin-right: 40px;
+    padding-bottom: 20px;
+}
+
+.hero {
+        height: 650px;
+        width: 100%;
+    }
+
+.hero h1 {
+    font-size: 40px;
+}
+
+    .budgetfriendly, .populardestination, .adventuretrips, .holidaytrips, .packages, .activities {
+    height: auto;
+    width: 100%;
+}
+
+.budgetfriendly h2, .populardestination h2, .adventuretrips h2, .holidaytrips h2, .packages h2, .activities h2 {
+    margin-left: 0px;
+    padding-left: 60px;
+    padding-top: 50px;
+}
+
+.text2 {
+    margin-left: 0px;
+    padding-left: 60px;
+    padding-right: 60px;
+    margin-bottom: 40px;
+}
+
+.destination1, .destination2, .adventure, .holiday, .packagesoffer, .activity {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    justify-content: center;
+    column-gap: 80px;
+    row-gap: 50px;
+    margin: 0px;
+    padding-bottom: 50px;
+}
+
+
+.destinationcards1, .destinationcards2, .destinationcards3, .destinationcards4, .packagecards { 
+    height: 310px;
+    width: 250px;
+    border-radius: 10px;
+    border: 2px solid #1A1D20;
+    background-color: #F9F6F2;
+}
+
+.img2 {
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.destinationcards {
+    height: 330px;
+    width: 250px;
+    border: 2px solid #1A1D20;
+    background-color: #F9F6F2;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+.image5 {
+    display: block;
+    height: 230px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+
+.button4 {
+    height: 30px;
+    width: 100px;
+    margin-left: 75px;
+    margin-top: 10px;
+    background-color: #F7D57C;
+    border: 1px solid #F7D57C;
+    border-radius: 10px;
+}
+
+.footer {
+    height: auto;
+    width: 100vw;
+    background-color: #022D4A;
+    padding-bottom: 60px;
+}
+
+
+
+.foot {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    place-items: center;
+    text-align: center;
+
+}
+
+
+.foot h3 {
+    color: white;
+    font-size: 18px;
+}
+
+.foot:first-child {
+    margin-left: 0px;
+}
+
+.foot:last-child {
+    margin-right: 0px;
+}
+
+
+.quicklinks {
+    padding-top: 66px;
+}
+
+.desti {
+    padding-top: 90px;
+}
+
+.package {
+    padding-top: 60px;
+}
+.contact-us {
+    padding-top: 20px;
+}
+
+
+
+}
+
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    
+    .head {
+    padding: 0;
+}
+
+.logo {
+    height: 44px;
+    width: auto;
+    margin-left: 0;
+}
+
+
+.navi {
+    padding-right: 0;
+    gap: 12px;
+}
+
+
+.nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #58C0D8;
+    padding: 16px;
+    gap: 8px;
+    z-index: 10;
+}
+
+.navi a {
+    font-size: 16px;
+    text-align: center;
+}
+
+.navi a:last-child {
+    margin-right: 0px;
+}
+
+a:hover {
+    color: white;
+    cursor: pointer;
+}
+
+#nav-toggle {
+    display: none;
+}
+
+#nav-toggle:checked ~ .nav-links {
+    display: flex;
+}
+
+.hamburger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.hamburger i {
+    font-size: 24px;
+    padding-top: 20px;
+    margin-right: 40px;
+    padding-bottom: 20px;
+}
+.filters a {
+    font-size: 14px;
+}
+.hero {
+        height: 650px;
+        width: 100%;
+    }
+
+    .hero h1 {
+    font-size: 46px;
+}
+    .budgetfriendly, .populardestination, .adventuretrips, .holidaytrips, .packages, .activities {
+    height: auto;
+    width: 100%;
+}
+
+.budgetfriendly h2, .populardestination h2, .adventuretrips h2, .holidaytrips h2, .packages h2, .activities h2 {
+    margin-left: 0px;
+    padding-left: 60px;
+}
+
+
+.text2 {
+    margin-left: 0px;
+    padding-left: 60px;
+    padding-right: 60px;
+    margin-bottom: 40px;
+}
+
+.destination1, .destination2, .adventure, .holiday, .packagesoffer, .activity {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    justify-content: center;
+    column-gap: 80px;
+    row-gap: 50px;
+    margin: 0px;
+    padding-bottom: 50px;
+}
+
+
+
+.footer {
+    height: auto;
+    width: 100vw;
+    background-color: #022D4A;
+    padding-bottom: 60px;
+}
+
+
+
+.foot {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    place-items: center;
+    text-align: center;
+
+}
+
+
+.foot h3 {
+    color: white;
+    font-size: 18px;
+}
+
+.foot:first-child {
+    margin-left: 0px;
+}
+
+.foot:last-child {
+    margin-right: 0px;
+}
+
+
+.quicklinks {
+    padding-top: 66px;
+}
+
+.desti {
+    padding-top: 90px;
+}
+
+.package {
+    padding-top: 60px;
+}
+.contact-us {
+    padding-top: 20px;
+}
+
+
+
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .hero {
+        height: 650px;
+        width: 100%;
+    }
+
+       .budgetfriendly, .populardestination, .adventuretrips, .holidaytrips, .packages, .activities {
+    height: auto;
+    width: 100%;
+}
+
+.budgetfriendly h2, .populardestination h2, .adventuretrips h2, .holidaytrips h2, .packages h2, .activities h2 {
+    margin-left: 0px;
+    padding-left: 60px;
+}
+
+.text2 {
+    margin-left: 0px;
+    padding-left: 60px;
+    padding-right: 60px;
+    margin-bottom: 40px;
+}
+
+.destination1, .destination2, .adventure, .holiday, .packagesoffer, .activity {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    justify-content: center;
+    column-gap: 80px;
+    row-gap: 50px;
+    margin: 0px;
+    padding-bottom: 50px;
+}
+
+
+    
+.footer {
+    height: 350px;
+    width: 100vw;
+    background-color: #022D4A;
+}
+
+
+.foot {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    place-items: center;
+}
+
+.foot:first-child {
+    margin-right: 50px;
+}
+
+.foot:last-child {
+    margin-left: 50px;
+}
+
+
+
+.quicklinks {
+    padding-top: 66px;
+}
+
+.quicklinks ul li {
+    padding-top: 10px;
+}
+
+.desti {
+    padding-top: 90px;
+}
+
+.desti ul li {
+    padding-top: 10px;
+}
+
+
+.package {
+    padding-top: 90px;
+}
+
+.package ul li {
+    padding-top: 10px;
+}
+
+
+.contact-us {
+    padding-top: 50px;
+}
+
+.contact-us p, .contact-us ul li {
+    padding-top: 10px;
+}
+
+
+}
+
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+    .hero {
+        height: 650px;
+        width: 100%;
+    }
+
+
+           .budgetfriendly, .populardestination, .adventuretrips, .holidaytrips, .packages, .activities {
+    height: auto;
+    width: 100%;
+}
+
+.budgetfriendly h2, .populardestination h2, .adventuretrips h2, .holidaytrips h2, .packages h2, .activities h2 {
+    margin-left: 0px;
+    padding-left: 60px;
+}
+
+.text2 {
+    margin-left: 0px;
+    padding-left: 60px;
+    padding-right: 60px;
+    margin-bottom: 40px;
+}
+
+.destination1, .destination2, .adventure, .holiday, .packagesoffer, .activity {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    justify-content: center;
+    column-gap: 80px;
+    row-gap: 50px;
+    margin: 0px;
+    padding-bottom: 50px;
+}
+
+
+    
+.footer {
+    height: 350px;
+    width: 100vw;
+    background-color: #022D4A;
+}
+
+
+.foot {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    place-items: center;
+}
+
+.foot:first-child {
+    margin-right: 50px;
+}
+
+.foot:last-child {
+    margin-left: 50px;
+}
+
+
+
+.quicklinks {
+    padding-top: 66px;
+}
+
+.quicklinks ul li {
+    padding-top: 10px;
+}
+
+.desti {
+    padding-top: 90px;
+}
+
+.desti ul li {
+    padding-top: 10px;
+}
+
+
+.package {
+    padding-top: 90px;
+}
+
+.package ul li {
+    padding-top: 10px;
+}
+
+
+.contact-us {
+    padding-top: 50px;
+}
+
+.contact-us p, .contact-us ul li {
+    padding-top: 10px;
+}
+
+
+}
+
+@media (min-width: 1400px) {
+    .hero {
+        height: 650px;
+        width: 100%;
+    }
+}
