@@ -234,7 +234,7 @@ a:hover {
     padding-top: 50px;
     height: 200px;
     width: 100%;
-    background-image: url(/assets/adsimagegemini3.png);
+    background-image: url(../assets/adsimagegemini3.png);
     color: white;
     font-weight: bold;
     font-size: 24px;
@@ -284,7 +284,7 @@ span {
     padding-top: 50px;
     height: 200px;
     width: 100%;
-    background-image: url(/assets/adsimagegemini2.png);
+    background-image: url(../assets/adsimagegemini2.png);
     color: white;
     font-weight: bold;
     font-size: 24px;
