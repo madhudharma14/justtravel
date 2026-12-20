@@ -68,7 +68,7 @@ a:hover {
 .hero {
     height: 300px;
     width: 100%;
-    background-image: url(/assets/newzealandimageforhero.jpg);
+    background-image: url(../assets/newzealandimageforhero.jpg);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;

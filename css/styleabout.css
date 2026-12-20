@@ -67,7 +67,7 @@ a:hover {
 .hero {
     height: 300px;
     width: 100%;
-    background-image: linear-gradient(to right, rgba(18, 22, 32, 0.82) 0%, rgba(18, 22, 32, 0.48) 45%, transparent 100%), url(/assets/newzealandimageforhero.jpg);
+    background-image: linear-gradient(to right, rgba(18, 22, 32, 0.82) 0%, rgba(18, 22, 32, 0.48) 45%, transparent 100%), url(../assets/newzealandimageforhero.jpg);
     background-position: top;
     background-repeat: no-repeat;
     background-size: cover;
