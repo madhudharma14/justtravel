@@ -69,7 +69,7 @@ a:hover {
 .hero {
     height: 650px;
     width: 100%;
-    background-image: linear-gradient(to right, rgba(2, 45, 74, 0.9) 0%, rgba(2, 45, 74, 0.8) 15%, rgba(2, 45, 74, 0.6) 30%, transparent 100%), url(../assets/londonheroimage.jpg);
+    background-image: linear-gradient(to right, rgba(2, 45, 74, 0.9) 0%, rgba(2, 45, 74, 0.8) 15%, rgba(2, 45, 74, 0.6) 30%, transparent 100%), url(./assets/londonheroimage.jpg);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -410,7 +410,7 @@ i{
 .plantrip {
     height: 200px;
     width: 100vw;
-    background-image: url(../assets/adsimagegemini1.png);
+    background-image: url(./assets/adsimagegemini1.png);
 }
 
 .trip {
